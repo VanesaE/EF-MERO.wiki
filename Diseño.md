@@ -1,5 +1,2 @@
 ![Menu](https://user-images.githubusercontent.com/88780516/129651988-90fd86fa-24c2-46dd-9ac0-53ccaf7985f3.png)
-![Avatar](https://user-images.githubusercontent.com/88780516/129652190-8e5a11d7-79e7-40e3-9432-8f15632c7765.jpeg)
-![Yoga](https://user-images.githubusercontent.com/88780516/129652235-cd379b40-def0-4d8e-9794-8302de5466f7.jpeg)
-![Mándalas](https://user-images.githubusercontent.com/88780516/129652295-5f03d322-0a98-461e-9da7-98c3b8400ca8.png)
-![Cuentos 1](https://user-images.githubusercontent.com/88780516/129652420-55211ac6-1579-4f10-8725-c2b8d05927b6.jpeg)
+

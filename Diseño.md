@@ -5,6 +5,7 @@
 ![Captura de pantalla (962)](https://user-images.githubusercontent.com/88780516/129842159-8bd6f21b-3653-4851-9b83-0937f74de8ee.png)
 ![Captura de pantalla (963)](https://user-images.githubusercontent.com/88780516/129842161-53191bc9-95c4-4e25-bbb2-6e36c0a5ff01.png)
 ![Captura de pantalla (964)](https://user-images.githubusercontent.com/88780516/129842185-0e696375-5382-4dcb-8597-394f8ba200a3.png)
+![Captura de pantalla (966)](https://user-images.githubusercontent.com/88780516/129842433-c90cbe1d-f340-4294-8e5f-d6f6629d32ae.png)
 ![Captura de pantalla (968)](https://user-images.githubusercontent.com/88780516/129842266-55f04365-39e0-43b7-9474-1d94a75c643e.png)
 ![Captura de pantalla (969)](https://user-images.githubusercontent.com/88780516/129842271-37049612-d15a-49cd-a013-9bdaf0458fb3.png)
 

@@ -8,5 +8,13 @@
 ![Captura de pantalla (966)](https://user-images.githubusercontent.com/88780516/129842433-c90cbe1d-f340-4294-8e5f-d6f6629d32ae.png)
 ![Captura de pantalla (968)](https://user-images.githubusercontent.com/88780516/129842266-55f04365-39e0-43b7-9474-1d94a75c643e.png)
 ![Captura de pantalla (969)](https://user-images.githubusercontent.com/88780516/129842271-37049612-d15a-49cd-a013-9bdaf0458fb3.png)
+![Captura de pantalla (967)](https://user-images.githubusercontent.com/88780516/129842540-3cbf6107-2613-4c20-bc38-80bb8eb26dc2.png)
+![Captura de pantalla (970)](https://user-images.githubusercontent.com/88780516/129842539-50c8a96b-a89e-4b21-b1db-ca49f6e89fea.png)
+![Captura de pantalla (971)](https://user-images.githubusercontent.com/88780516/129842554-0d4b5b9b-0e2f-44ef-a090-e6d8fcc1baf4.png)
+![Captura de pantalla (972)](https://user-images.githubusercontent.com/88780516/129842553-480cc252-3fb0-415d-a488-8f368b2ef1cf.png)
+![Captura de pantalla (976)](https://user-images.githubusercontent.com/88780516/129842555-d919e98b-bdae-4fd5-91a1-82cc114c3a3c.png)
+![Captura de pantalla (973)](https://user-images.githubusercontent.com/88780516/129842556-0ce5d057-0a25-4346-af1b-060f573f2f2b.png)
+![Captura de pantalla (974)](https://user-images.githubusercontent.com/88780516/129842557-4cf463fa-2044-4ec4-88a7-8a92c5d9d04d.png)
+![Captura de pantalla (975)](https://user-images.githubusercontent.com/88780516/129842558-2421b515-081b-4c34-b150-9903e9654a15.png)
 
 
